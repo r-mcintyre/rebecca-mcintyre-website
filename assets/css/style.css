@@ -19,5 +19,5 @@ a:not(.btn,.text-dark) {
 }
 
 h1,h2,h3,h4,h5,.h1,.h2,.h3,.h4,.h5 {
-  font-family: 'Nanum Myeongjo ExtraBold', serif
+  font-family: 'Nanum Myeongjo ExtraBold', 'times new roman', serif
 }
